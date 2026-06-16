@@ -1,0 +1,22 @@
+# UI5 TypeScript
+
+> Overall TypeScript documentation for UI5 and crawlable API reference for the OpenUI5 and SAPUI5 frameworks when used with TypeScript.
+
+The API documentation is generated from the @openui5/types and @sapui5/types npm packages and contains additional types which are not in the regular UI5 API documentation
+at https://ui5.sap.com/ and https://sdk.openui5.org/. Examples for these additional types are the control-specific event parameters like `Input$LiveChangeEventParameters` of `sap/m/Input`
+and the respective events like `Input$LiveChangeEvent` as well as the constructor settings object type like e.g. `$InputSettings`.
+
+## Docs
+
+- [UI5 & TypeScript homepage](https://ui5.github.io/typescript/): Guides, FAQ, and getting started with TypeScript in UI5
+- [Release Notes](https://ui5.github.io/typescript/releasenotes): Version history and changes related to using UI5 with TypeScript
+- [API Reference](https://ui5.github.io/typescript/api/): Index of all generated API docs (OpenUI5 + SAPUI5)
+- [Sitemap Index](https://ui5.github.io/typescript/sitemap.xml): Machine-readable index of all sitemaps
+
+## API Documentation
+
+- [OpenUI5 API versions](https://ui5.github.io/typescript/api/openui5/): All available OpenUI5 versions
+- [SAPUI5 API versions](https://ui5.github.io/typescript/api/sapui5/): All available SAPUI5 versions
+- [API llms.txt](https://ui5.github.io/typescript/api/llms.txt): LLM-friendly overview with version-specific library links
+- [npm: @openui5/types](https://www.npmjs.com/package/@openui5/types): OpenUI5 type definitions package
+- [npm: @sapui5/types](https://www.npmjs.com/package/@sapui5/types): SAPUI5 type definitions package
